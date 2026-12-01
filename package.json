@@ -1,0 +1,38 @@
+{
+  "name": "saqr-icons-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Saqr Icons — Canonical SVG icon collection, developer packages, icon fonts, and searchable catalogue by Saqr Tech.",
+  "homepage": "https://icons.saqrtech.github.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaqrCorp/icons.saqrtech.github.io.git"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validation/validate-icons.mjs",
+    "optimize": "node scripts/optimization/optimize-svgs.mjs",
+    "build:fonts": "node scripts/font-building/build-fonts.mjs",
+    "build:archives": "node scripts/release/build-archives.mjs",
+    "build:packages": "pnpm --filter \"./packages/*\" build",
+    "build:website": "pnpm build:fonts && pnpm build:archives && pnpm --filter saqr-icons-website build",
+    "build": "pnpm validate && pnpm build:packages && pnpm build:website",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "pnpm exec biome check .",
+    "typecheck": "pnpm --filter \"./packages/*\" typecheck && pnpm --filter saqr-icons-website typecheck"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.0",
+    "archiver": "^7.0.1",
+    "svg2ttf": "^6.0.3",
+    "svgicons2svgfont": "^15.0.0",
+    "svgo": "^3.3.2",
+    "ttf2woff": "^3.0.0",
+    "ttf2woff2": "^8.0.1",
+    "typescript": "^5.7.3"
+  }
+}

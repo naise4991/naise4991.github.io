@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs and caches
+dist/
+.astro/
+.svelte-kit/
+coverage/
+*.tsbuildinfo
+*.tgz
+.wrangler/
+
+# Reproducible outputs generated from icons/ and metadata/
+/fonts/generated/
+/fonts/css/
+/packages/*/src/generated/
+/website/public/generated/
+
+# Excluded raw Figma sheet (canonical SVGs live in icons/)
+Full UI icon library — 2,055 icons.svg
+
+# Agent instructions, specs, memory, and internal audit docs (kept local, not public)
+AGENTS.md
+.agents/
+SAQR_AGENT_INSTRUCTIONS.md
+Saqr_Icons_Agent_Implementation_Specification.md
+docs/audit/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log

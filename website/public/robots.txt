@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://icons.saqrtech.github.io/sitemap.xml

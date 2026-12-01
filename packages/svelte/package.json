@@ -1,0 +1,36 @@
+{
+  "name": "@saqr-tech/icons-svelte",
+  "version": "1.0.0",
+  "description": "Tree-shakeable Svelte components for Saqr Icons by Saqr Tech.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "homepage": "https://icons.saqrtech.github.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaqrCorp/icons.saqrtech.github.io.git",
+    "directory": "packages/svelte"
+  },
+  "svelte": "./src/generated/index.js",
+  "types": "./src/generated/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/generated/index.d.ts",
+      "svelte": "./src/generated/index.js",
+      "default": "./src/generated/index.js"
+    },
+    "./icons/*": "./src/generated/icons/*"
+  },
+  "files": ["src/generated", "LICENSE-MIT", "NOTICE"],
+  "peerDependencies": {
+    "svelte": ">=4.0.0"
+  },
+  "dependencies": {
+    "@saqr-tech/icons": "workspace:*"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "typecheck": "node -e \"console.log('Svelte declarations generated')\"",
+    "build": "node scripts/generate.mjs"
+  }
+}

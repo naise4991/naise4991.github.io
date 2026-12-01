@@ -1,0 +1,42 @@
+{
+  "name": "@saqr-tech/icons-react",
+  "version": "1.0.0",
+  "description": "Tree-shakeable React components for Saqr Icons by Saqr Tech.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "homepage": "https://icons.saqrtech.github.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaqrCorp/icons.saqrtech.github.io.git",
+    "directory": "packages/react"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/generated/icons/*.d.ts",
+      "import": "./dist/generated/icons/*.js"
+    }
+  },
+  "files": ["dist", "LICENSE-MIT", "NOTICE"],
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "dependencies": {
+    "@saqr-tech/icons": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/generate.mjs && tsc"
+  }
+}

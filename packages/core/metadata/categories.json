@@ -1,0 +1,192 @@
+[
+  {
+    "id": "coding",
+    "name": "Coding",
+    "count": 175
+  },
+  {
+    "id": "arrows",
+    "name": "Arrows",
+    "count": 173
+  },
+  {
+    "id": "social-communication",
+    "name": "Social & Communication",
+    "count": 155
+  },
+  {
+    "id": "navigation",
+    "name": "Navigation",
+    "count": 85
+  },
+  {
+    "id": "files",
+    "name": "Files",
+    "count": 128
+  },
+  {
+    "id": "media",
+    "name": "Media",
+    "count": 134
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "count": 43
+  },
+  {
+    "id": "actions-settings",
+    "name": "Actions & Settings",
+    "count": 16
+  },
+  {
+    "id": "people-accounts",
+    "name": "People & Accounts",
+    "count": 77
+  },
+  {
+    "id": "alerts-status",
+    "name": "Alerts & Status",
+    "count": 36
+  },
+  {
+    "id": "time-calendar",
+    "name": "Time & Calendar",
+    "count": 61
+  },
+  {
+    "id": "charts-analytics",
+    "name": "Charts & Analytics",
+    "count": 33
+  },
+  {
+    "id": "finance",
+    "name": "Finance",
+    "count": 54
+  },
+  {
+    "id": "shopping-commerce",
+    "name": "Shopping & Commerce",
+    "count": 19
+  },
+  {
+    "id": "connectivity",
+    "name": "Connectivity",
+    "count": 30
+  },
+  {
+    "id": "devices",
+    "name": "Devices",
+    "count": 76
+  },
+  {
+    "id": "layout",
+    "name": "Layout",
+    "count": 150
+  },
+  {
+    "id": "design",
+    "name": "Design",
+    "count": 59
+  },
+  {
+    "id": "cursors",
+    "name": "Cursors",
+    "count": 5
+  },
+  {
+    "id": "typography",
+    "name": "Typography",
+    "count": 145
+  },
+  {
+    "id": "math",
+    "name": "Math",
+    "count": 18
+  },
+  {
+    "id": "shapes",
+    "name": "Shapes",
+    "count": 16
+  },
+  {
+    "id": "accessibility",
+    "name": "Accessibility",
+    "count": 11
+  },
+  {
+    "id": "education-learning",
+    "name": "Education & Learning",
+    "count": 37
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "count": 28
+  },
+  {
+    "id": "health-medical",
+    "name": "Health & Medical",
+    "count": 16
+  },
+  {
+    "id": "buildings",
+    "name": "Buildings",
+    "count": 9
+  },
+  {
+    "id": "home",
+    "name": "Home",
+    "count": 37
+  },
+  {
+    "id": "tools",
+    "name": "Tools",
+    "count": 12
+  },
+  {
+    "id": "transportation",
+    "name": "Transportation",
+    "count": 37
+  },
+  {
+    "id": "travel",
+    "name": "Travel",
+    "count": 12
+  },
+  {
+    "id": "food-drink",
+    "name": "Food & Drink",
+    "count": 68
+  },
+  {
+    "id": "animals",
+    "name": "Animals",
+    "count": 9
+  },
+  {
+    "id": "nature-sustainability",
+    "name": "Nature & Sustainability",
+    "count": 21
+  },
+  {
+    "id": "weather-seasons",
+    "name": "Weather & Seasons",
+    "count": 27
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "count": 11
+  },
+  {
+    "id": "gaming",
+    "name": "Gaming",
+    "count": 23
+  },
+  {
+    "id": "emoji",
+    "name": "Emoji",
+    "count": 9
+  }
+]

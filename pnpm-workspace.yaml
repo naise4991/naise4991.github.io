@@ -1,0 +1,9 @@
+packages:
+  - "packages/*"
+  - "website"
+
+allowBuilds:
+  "@biomejs/biome": true
+  "ttf2woff2": true
+  "esbuild": true
+  "es5-ext": false

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M4 4H20C21.105 4 22 4.9 22 6V18C22 19.1 21.105 20 20 20H4C2.895 20 2 19.1 2 18V6C2 4.9 2.895 4 4 4Z"/>
+  <path d="M2 8H22"/>
+  <path d="M10 14C10 15.1 9.105 16 8 16C6.895 16 6 15.1 6 14C6 12.9 6.895 12 8 12C9.105 12 10 12.9 10 14Z"/>
+  <path d="M8 12H16"/>
+  <path d="M18 14C18 15.1 17.105 16 16 16C14.895 16 14 15.1 14 14C14 12.9 14.895 12 16 12C17.105 12 18 12.9 18 14Z"/>
+</svg>

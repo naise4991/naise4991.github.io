@@ -1,0 +1,37 @@
+{
+  "name": "@saqr-tech/icons",
+  "version": "1.0.0",
+  "description": "Canonical SVG icon collection and metadata by Saqr Tech.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "homepage": "https://icons.saqrtech.github.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaqrCorp/icons.saqrtech.github.io.git",
+    "directory": "packages/core"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./metadata": {
+      "types": "./dist/metadata.d.ts",
+      "import": "./dist/metadata.js"
+    },
+    "./icons/*": {
+      "types": "./dist/generated/icons/*.d.ts",
+      "import": "./dist/generated/icons/*.js"
+    },
+    "./svg/outline/*": "./svg/outline/*"
+  },
+  "files": ["dist", "svg", "metadata", "LICENSE-MIT", "LICENSE-CC-BY-4.0", "NOTICE"],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/generate.mjs && tsc"
+  }
+}

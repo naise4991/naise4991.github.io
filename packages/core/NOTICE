@@ -1,0 +1,17 @@
+Saqr Icons
+Copyright (c) 2026 Saqr Tech (https://icons.saqrtech.github.io)
+
+Licensing Scope:
+- Original Saqr icon artwork (icons/**) is licensed under Creative Commons
+  Attribution 4.0 International (CC BY 4.0). See LICENSE-CC-BY-4.0.
+- Website source code, build scripts, generators, and package implementation
+  code are licensed under the MIT License. See LICENSE-MIT.
+- Saqr Tech names, logos, and brand marks are not licensed under either of the
+  above. See TRADEMARKS.md.
+
+Attribution Example:
+  Icons provided by Saqr Icons — https://icons.saqrtech.github.io
+  Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Third-Party Software Dependencies:
+- See docs/DEPENDENCIES.md for all npm packages and their respective licenses.
